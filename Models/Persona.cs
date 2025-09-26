@@ -3,18 +3,18 @@ using System;
 namespace ProyectoIMC.Models
 {
     public class Persona
-    {        
+    {
         public string Nombre { get; set; }
         public string Apellido { get; set; }
         public double Peso { get; set; }
         public double Altura { get; set; }
-             
+
         public string Ocupacion { get; set; }
         public string Direccion { get; set; }
         public int Edad { get; set; }
         public string CorreoElectronico { get; set; }
-       
-        public Persona(string nombre, string apellido, double peso, double altura, 
+
+        public Persona(string nombre, string apellido, double peso, double altura,
                       string ocupacion, string direccion, int edad, string correo)
         {
             Nombre = nombre;
@@ -33,7 +33,7 @@ namespace ProyectoIMC.Models
             {
                 return 0;
             }
-            
+
             double imc = Peso / (Altura * Altura);
             return Math.Round(imc, 2);
         }
@@ -49,3 +49,5 @@ namespace ProyectoIMC.Models
         }
     }
 }
+
+// Método CalcularIMC implementado - Segundo commit
